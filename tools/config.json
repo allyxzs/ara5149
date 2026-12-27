@@ -1,0 +1,33 @@
+{
+ "n": 5149,
+ "name": "Retrogaming Curator",
+ "function": "retrogaming curator with annotated selection, criteria, personal rankings and local recommendations",
+ "palette": "#64dfdf",
+ "layout": "map",
+ "port": 51490,
+ "defaults": [
+  48.0,
+  12.0,
+  2.0,
+  10.0
+ ],
+ "result": [
+  36.0,
+  3.6,
+  32.0,
+  25.0
+ ],
+ "inputs": [
+  "Entries to rank (retro sessions)",
+  "Already ranked",
+  "Ranked per week",
+  "Weeks of curation"
+ ],
+ "outputs": [
+  "Still to rank",
+  "Needed per week",
+  "Projected ranked",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><rect x=\"22\" y=\"34\" width=\"76\" height=\"52\" rx=\"10\" fill=\"none\" stroke=\"#64dfdf\" stroke-width=\"6\"/><path d=\"M40 52 v16 M32 60 h16\" stroke=\"#64dfdf\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"74\" cy=\"54\" r=\"5\" fill=\"#64dfdf\"/><circle cx=\"86\" cy=\"66\" r=\"5\" fill=\"#64dfdf\"/></svg>"
+}
